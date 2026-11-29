@@ -1,7 +1,7 @@
 +++
 id = "P-001"
 title = "scarab-compose — document-level composition kernel"
-status = "in-progress"
+status = "open"
 created = "2026-11-24"
 owner = "devin"
 priority = "med"
